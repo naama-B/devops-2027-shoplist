@@ -1,0 +1,9 @@
+# app-config.yml - app settings (not secrets) for backend and stats
+apiVersion: v1
+kind: ConfigMap                  # settings, not a secret, so ConfigMap and not Secret
+metadata:
+  name: app-config
+  namespace: shoplist
+data:
+  DB_HOST: postgres              # name of the postgres Service. The name is the address
+  BACKEND_URL: http://backend:5000   # backend Service name, with http:// and port
