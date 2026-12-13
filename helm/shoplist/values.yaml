@@ -16,7 +16,7 @@ backend:
 
 
 stats:
-  replicas: 2
+  replicas: 1
   image:
     repository: shoplist-stats
     tag: local
